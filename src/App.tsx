@@ -23,7 +23,7 @@ function App() {
     return (
         <>
             <h1>Cursed metronome</h1>
-            <input type="range" min={1} max={200} onChange={handleBpmChange}/>
+            <input type="range" min={MIN_BPM} max={MAX_BPM} onChange={handleBpmChange}/>
 
             <div>{bpm} BPM</div>
 

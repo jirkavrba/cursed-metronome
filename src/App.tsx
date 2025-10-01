@@ -3,7 +3,7 @@ import './App.css'
 import { videos } from "./videos.ts";
 
 const MIN_BPM = 1;
-const MAX_BPM = 420;
+const MAX_BPM = 400;
 
 function App() {
     const [bpm, setBpm] = useState(1);
